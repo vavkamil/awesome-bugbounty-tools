@@ -595,6 +595,7 @@
 - [RedAmon](https://github.com/samugit83/redamon) - Open source (MIT) self-hosted AI pentest framework that maps the target's attack surface into a graph, exploits from a Kali sandbox with human approval gates, and opens pull requests that fix the findings.
 - [Pentest-Swarm](https://github.com/Armur-Ai/Pentest-Swarm-AI) - Open-source multi-agent AI pentester for web apps and APIs that confirms findings with out-of-band, differential-response and timing checks before reporting them.
 - [CybeDefend](https://github.com/CybeDefend/cybedefend) - Open source (AGPL-3.0) security audit run by your own coding agent: open source scanners first, then the agent hunts access control and business logic flaws and proves each one with an exploit written as a test in the repo's own suite.
+- [ARIN RDAP MCP](https://github.com/theluckystrike/arin-rdap-ip-org-lookup-mcp) - Open source Model Context Protocol server for querying ARIN RDAP IPv4/IPv6 network allocations, ASN registrations, organization records, and abuse contacts during recon.
 
 ---
 
