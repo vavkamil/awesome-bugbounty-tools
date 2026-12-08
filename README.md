@@ -616,6 +616,7 @@
 - [cvemap](https://github.com/projectdiscovery/cvemap) - Modern CLI for exploring vulnerability data with powerful search, filtering, and analysis capabilities.
 - [cut-cdn](https://github.com/ImAyrix/cut-cdn) - Removing CDN IPs from the list of IP addresses.
 - [ds_store_exp](https://github.com/lijiejie/ds_store_exp) - A .DS_Store file disclosure exploit. It parses .DS_Store file and downloads files recursively. 
+- [ToolBook](https://github.com/Yescrypt/ToolBook) - Local, offline command reference covering 495+ pentest tools across recon, OSINT, web, AD, wireless, forensics, and bug bounty, with target-aware commands and a forkable JSON tool database.
 
 ---
 
