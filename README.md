@@ -272,6 +272,7 @@
 ### Insecure Direct Object References
 
 - [Autorize](https://github.com/Quitten/Autorize) - Automatic authorization enforcement detection extension for burp suite written in Jython developed by Barak Tawily
+- [LogicHound](https://github.com/botis12/LogicHound) - Guard-first, detection-first IDOR / broken access control scanner for authorized testing, with a hard scope allowlist, multi-identity replay and bounty-style report drafts
 
 ### Open Redirect
 
