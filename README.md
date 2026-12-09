@@ -595,6 +595,7 @@
 - [RedAmon](https://github.com/samugit83/redamon) - Open source (MIT) self-hosted AI pentest framework that maps the target's attack surface into a graph, exploits from a Kali sandbox with human approval gates, and opens pull requests that fix the findings.
 - [Pentest-Swarm](https://github.com/Armur-Ai/Pentest-Swarm-AI) - Open-source multi-agent AI pentester for web apps and APIs that confirms findings with out-of-band, differential-response and timing checks before reporting them.
 - [CybeDefend](https://github.com/CybeDefend/cybedefend) - Open source (AGPL-3.0) security audit run by your own coding agent: open source scanners first, then the agent hunts access control and business logic flaws and proves each one with an exploit written as a test in the repo's own suite.
+- [Violin](https://github.com/Strategic-Automation/violin) - Open-source (MIT) supervised pentest profile for Hermes Agent with 48 routed playbooks, a fail-closed scope guard at the tool and browser boundary, disk-persistent engagement state, and findings bound to Ed25519-signed execution receipts.
 
 ---
 
