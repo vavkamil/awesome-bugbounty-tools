@@ -112,6 +112,7 @@
 - [ScanCannon](https://github.com/johnnyxmas/ScanCannon) - Combines the speed of masscan with the reliability and detailed enumeration of nmap
 - [nrich](https://gitlab.com/shodan-public/nrich) - A command-line tool to quickly analyze all IPs in a file and see which ones have open ports/ vulnerabilities.
 - [NimScan](https://github.com/elddy/NimScan/) - Fast Port Scanner 🚀 
+- [oleg-x402-tools](https://github.com/foredstudio/oleg-x402-tools) - Single-call DNS/TLS, X.509 SSL cert chain, HTTP security headers, webhook security, and GitHub supply-chain audit APIs (`https://x402.fored.id`, pay-per-call via Base USDC x402 + remote MCP)
 
 ### Screenshots
 
