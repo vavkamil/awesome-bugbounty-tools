@@ -596,6 +596,7 @@
 - [Pentest-Swarm](https://github.com/Armur-Ai/Pentest-Swarm-AI) - Open-source multi-agent AI pentester for web apps and APIs that confirms findings with out-of-band, differential-response and timing checks before reporting them.
 - [CybeDefend](https://github.com/CybeDefend/cybedefend) - Open source (AGPL-3.0) security audit run by your own coding agent: open source scanners first, then the agent hunts access control and business logic flaws and proves each one with an exploit written as a test in the repo's own suite.
 - [Violin](https://github.com/Strategic-Automation/violin) - Open-source (MIT) supervised pentest profile for Hermes Agent with 48 routed playbooks, a fail-closed scope guard at the tool and browser boundary, disk-persistent engagement state, and findings bound to Ed25519-signed execution receipts.
+- [ctfpy](https://github.com/LJW-123555/ctfpy) - Verification layer for agent-driven web testing: 22 detectors exposed as 19 MCP tools, where a finding is reported only if the response contains proof — real command output, real file bytes, or the uploaded file fetched back and executed — never a response diff.
 
 ---
 
