@@ -459,6 +459,7 @@
 - [dvcs-ripper](https://github.com/kost/dvcs-ripper) - Rip web accessible (distributed) version control systems: SVN/GIT/HG...
 - [Gato (Github Attack TOolkit)](https://github.com/praetorian-inc/gato) - GitHub Self-Hosted Runner Enumeration and Attack Tool 
 - [zizmor](https://github.com/zizmorcore/zizmor) - Static analysis tool for GitHub Actions 
+- [node9 scan-repo](https://github.com/node9-ai/node9-proxy) - Finds GitHub Actions workflows where an issue or pull request from anyone reaches an AI agent with a shell or a write token
 
 ### Buckets
 
