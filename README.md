@@ -586,6 +586,7 @@
 - [CyberChef](https://github.com/gchq/CyberChef) - The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and data analysis
 - [notify](https://github.com/projectdiscovery/notify) - Notify is a Go-based assistance package that enables you to stream the output of several tools (or read from a file) and publish it to a variety of supported platforms.
 - [wakaru](https://github.com/pionxzh/wakaru) - Decompiles production JavaScript bundles (webpack, esbuild, Metro, and more) into readable modules, so JS files are easier to review and search.
+- [ansishot](https://github.com/34zY/ansishot) - Render ANSI terminal output (scans, PoC sessions) into clean PNGs and animated GIFs for reports, with terminal palette matching and an MCP server
 
 ### AI Agents
 
