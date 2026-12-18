@@ -182,6 +182,7 @@
 - [jsluice](https://github.com/BishopFox/jsluice) - This tool extracts URLs, paths, secrets, and other interesting bits from JavaScript files. Values are extracted based not just on how they look, but also based on how they are used.
 
 ### Parameters
+- [PhantomHunt & ChronoLeak](https://github.com/ptrace-ghost/PhantomHunt-ChronoLeak-Demo) - Lightweight (<150MB RAM) web vulnerability & statistical timing side-channel oracle suite with WAF auto-stealth.
 
 - [parameth](https://github.com/maK-/parameth) - This tool can be used to brute discover GET and POST parameters
 - [param-miner](https://github.com/PortSwigger/param-miner) - This extension identifies hidden, unlinked parameters. It's particularly useful for finding web alterx poisoning vulnerabilities.
