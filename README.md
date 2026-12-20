@@ -587,6 +587,7 @@
 - [CyberChef](https://github.com/gchq/CyberChef) - The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and data analysis
 - [notify](https://github.com/projectdiscovery/notify) - Notify is a Go-based assistance package that enables you to stream the output of several tools (or read from a file) and publish it to a variety of supported platforms.
 - [wakaru](https://github.com/pionxzh/wakaru) - Decompiles production JavaScript bundles (webpack, esbuild, Metro, and more) into readable modules, so JS files are easier to review and search.
+- [HISN](https://mohamedhanyegdm-sudo.github.io/hisn-vuln-tool/) - Arabic-first, single-file vulnerability assessment workbench: CVSS v3.1 scoring, a 60-entry vulnerability playbook with fixes, CVE enrichment (NVD, EPSS, CISA KEV), Nmap/ZAP/Nessus import, and client-ready report generation.
 
 ### AI Agents
 
