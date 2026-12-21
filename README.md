@@ -222,6 +222,7 @@
 - [CORStest](https://github.com/RUB-NDS/CORStest) - A simple CORS misconfiguration scanner
 - [cors-scanner](https://github.com/laconicwolf/cors-scanner) - A multi-threaded scanner that helps identify CORS flaws/misconfigurations
 - [CorsMe](https://github.com/Shivangx01b/CorsMe) - Cross Origin Resource Sharing MisConfiguration Scanner
+- [cors-hunter](https://github.com/MrVempiree/cors-hunter) - Rust CORS misconfiguration scanner — origin reflection, null origin, wildcard with credentials and preflight checks, safe read-only probes
 
 ### CRLF Injection
 
