@@ -206,6 +206,7 @@
 
 - [bbscope](https://github.com/sw33tLie/bbscope) - Scope aggregation tool for HackerOne, Bugcrowd, Intigriti, YesWeHack, Immunefi
 - [jsmon](https://github.com/robre/jsmon) - A Javascript change monitoring tool for Bug Bounty.
+- [scriptvouch-cli](https://github.com/karimdjermoun-svg/scriptvouch-cli) - Zero-dependency MIT CLI & GitHub Action for payment-page JavaScript inventory, CSP, and SRI integrity checks.
 
 ---
 
