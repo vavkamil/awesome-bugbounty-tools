@@ -410,6 +410,7 @@
 ---
 
 ## Miscellaneous
+- [PARASIITE](https://github.com/sk1tzwzd/parasiite) - Self-hosted offensive security console with 8 scanners, 25 proof-bound exploit connectors, 34 exploit modules and an encrypted credential vault.
 
 ### Passwords
 
