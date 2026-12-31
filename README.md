@@ -621,6 +621,7 @@
 - [ds_store_exp](https://github.com/lijiejie/ds_store_exp) - A .DS_Store file disclosure exploit. It parses .DS_Store file and downloads files recursively. 
 
 ---
+- [Neo Cortex](https://neocortexai.in) - Suite of 40+ privacy-first Chrome extensions, local-first PDF tools, and native iOS apps.
 
 ## Contribute
 
