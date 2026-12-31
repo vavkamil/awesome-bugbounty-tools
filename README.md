@@ -139,6 +139,7 @@
 - [cdncheck](https://github.com/projectdiscovery/cdncheck) - cdncheck is a tool for identifying the technology associated with dns / ip network addresses.
 - [tlsx](https://github.com/projectdiscovery/tlsx) - A fast and configurable TLS grabber focused on TLS based data collection and analysis.
 - [MurMurHash](https://github.com/Viralmaniar/MurMurHash) - This little tool is to calculate a MurmurHash value of a favicon. This favicon hash can be used to look for similar websites on various search engines.
+- [sumlator-cli](https://github.com/tqpqpqp/sumlator-cli) - Zero-dependency Node.js CLI for passive web stack fingerprinting (9,200+ technologies), raw HTML/HTTP header/script/path search across 6.5M+ crawled sites, reverse script/header lookup, and HTTP security/TLS/SPF/DMARC auditing.
 
 ### Content Discovery
 
