@@ -551,6 +551,7 @@
 - [Lonkero](https://github.com/bountyyfi/lonkero) - Enterprise-grade web vulnerability scanner with 60+ attack modules, built in Rust for penetration testing and security assessments.
 - [OWASP PTK](https://github.com/DenisPodgurskii/pentestkit) -  Browser-based vulnerability scanner for bug bounty and pentesting workflows, combining DAST, SAST, IAST, and SCA capabilities to detect runtime, source-level, interactive, and dependency-related security issues.
 - [Crossfyre Toolchain](https://github.com/clickswave/crossfyre-toolchain) - Rust engines for subdomains, ports, content discovery, fingerprinting and nuclei-compatible templates, with each finding confirmed before it is reported.
+- [ZeroCI](https://github.com/Liebreich-Software/zeroci) - Zero-egress offline static security scanner for GitHub Actions workflows, Dockerfiles, and Docker Compose (25+ rules catching script injection, unpinned actions, container escapes, and hardcoded secrets with SARIF 2.1.0 output).
 
 
 ### Permutation
